@@ -1,0 +1,12 @@
+# Ignorer le dossier des fichiers compilés (défini dans sudoku.gpr)
+obj/
+
+# Ignorer les fichiers temporaires et exécutables potentiels à la racine
+*.exe
+*.o
+*.ali
+*.bexch
+
+# Fichiers systèmes (Mac/Windows)
+.DS_Store
+Thumbs.db
